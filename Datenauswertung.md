@@ -1,1 +1,1 @@
-* Erreichbarkeit
+* Erreichbarkeit der Eingänge und farbliche Entfernung zur Poststelle 
